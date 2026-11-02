@@ -1,0 +1,5 @@
+Java I/O streams
+Byte streams read and write raw bytes
+Character streams work with text and handle encodings for us automatically
+Filter streams add new behaviour to an existing stream
+Object streams save whole objects
