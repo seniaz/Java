@@ -1,0 +1,2 @@
+Java Lab 10: reflection, logging, internationalization.
+Привіт, КПІ! Група ІМ-42.
